@@ -1,0 +1,9 @@
+services:
+  programming_models:
+    build: .
+    container_name: programming_models
+    volumes:
+      - ./src:/app
+      - .:/app
+    stdin_open: true
+    tty: true

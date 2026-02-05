@@ -1,0 +1,20 @@
+# Binarios
+app
+*.o
+
+# Logs
+*.log
+
+# Temporales
+*~
+*.swp
+
+# Docker
+*.tar
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
